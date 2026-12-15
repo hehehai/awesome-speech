@@ -14,6 +14,7 @@
   * [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) - Multi-lingual large voice generation model with zero-shot voice cloning and emotion control.
   * [ChatTTS](https://github.com/2noise/ChatTTS) - Conversational TTS model optimized for dialogue scenarios with natural prosody and multi-speaker synthesis.
   * [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - Few-shot voice cloning with 1-minute reference audio.
+  * [AudioSmith](https://github.com/hehehai/AudioSmith) - Local TTS app for Apple silicon Macs that synthesizes Chinese dialogue from scripts with named speaker turns and `[对话]` blocks.
 
 ## Voice Conversion
 
